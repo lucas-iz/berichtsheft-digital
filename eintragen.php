@@ -77,11 +77,11 @@
                 <a href="#" onclick="document.schicksWeiter.submit();">Direkt drucken?</a>
                 <br><br>';
                 
-                echo '<a href="http://lucashahn.de/berichte/create.php">Einen neuen Eintrag verfassen?!</a>';
+                echo '<a href="create.php">Einen neuen Eintrag verfassen?!</a>';
             }
             else {
                 echo 'Du musst alle Felder ausf&uuml;llen, um einen Beitrag zu einzuschicken!<br><br>';
-                echo '<a href="http://lucashahn.de/berichte/create.php">Versuche es nochmal!</a>';
+                echo '<a href="create.php">Versuche es nochmal!</a>';
             }
         }
         

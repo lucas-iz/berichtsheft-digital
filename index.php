@@ -9,13 +9,13 @@
         
         <p>Was m&ouml;chtest du machen?</p>
         <ul>
-            <li><a href="/berichte/view.php">Wochenansicht Drucken</a></li>
+            <li><a href="view.php">Wochenansicht Drucken</a></li>
                 <br>
-            <li><a href="/berichte/create.php">Neuer Eintrag</a></li>
+            <li><a href="create.php">Neuer Eintrag</a></li>
                 <br>
-            <li><a href="/berichte/edit.php">Eintrag bearbeiten</a></li>
+            <li><a href="edit.php">Eintrag bearbeiten</a></li>
                 <br>
-            <li><a href="/berichte/search.php">Eintr&auml;ge durchsuchen</a></li>
+            <li><a href="search.php">Eintr&auml;ge durchsuchen</a></li>
         </ul>
     
     </body>
