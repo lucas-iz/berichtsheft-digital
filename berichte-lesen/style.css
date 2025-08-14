@@ -1,0 +1,64 @@
+body {
+    font-family: Helvetica; 
+    font-size: 27px;
+}
+td {
+    padding: 10px;
+    font-size: 20px;
+}
+
+#outside-table {
+    padding: 15px;
+}
+
+#kopf-links {
+    font-size: 42px;
+}
+
+#kopf-rechts {
+    font-size: 25px;
+    padding-top: 23px;
+}
+
+#first-row {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#first-col {
+    font-weight: bold;
+    text-align: center;
+    font-size: 23px;
+}
+
+#groesser {
+    font-size: 30px;
+    text-align: center;
+}
+
+#taten {
+    font-size: 25px;
+    vertical-align: top;
+}
+
+#unterschrift {
+    width: 50%;
+    vertical-align: bottom;
+}
+
+#leiste {
+    display: inline;
+    font-size: 30px;
+}
+
+@media print{
+    #leiste {
+        display: none;
+    }
+}
+
+.button-gross{
+    width: 100px;
+    height: 50px;
+}
